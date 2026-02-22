@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Space Shooter - Milestone 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Loading Screen -->
+        <div id="loading-screen">
+            <h1>LOADING...</h1>
+            <div class="loading-bar">
+                <div id="loading-progress"></div>
+            </div>
+            <p id="loading-text">Loading assets...</p>
+        </div>
+
+        <!-- Game Canvas -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- HUD -->
+        <div id="hud" class="hidden">
+            <div class="hud-left">
+                <div id="wave">WAVE: 1</div>
+                <div id="score">SCORE: 0</div>
+            </div>
+            <div class="hud-center">
+                <div id="weapon-info" class="hidden"></div>
+            </div>
+            <div class="hud-right">
+                <div id="combo" class="hidden">COMBO: x1</div>
+                <div id="lives">LIVES: 3</div>
+                <div id="health">HP: ❤❤❤❤❤</div>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="hidden">
+            <h1>RETRO SPACE SHOOTER</h1>
+            <div class="subtitle">Milestone 3: Boss Battles!</div>
+            <div class="controls">
+                <p><strong>CONTROLS</strong></p>
+                <p>← → ↑ ↓ or WASD - Move Ship</p>
+                <p>SPACE - Shoot</p>
+                <p>ESC - Pause (in game)</p>
+                <p>M - Mute/Unmute Sound</p>
+                <p>B - Boss Test (spawns boss immediately)</p>
+            </div>
+            <div class="features">
+                <p><strong>NEW IN MILESTONE 3</strong></p>
+                <p>🎭 EPIC BOSS BATTLES Every 3 Waves!</p>
+                <p>🚀 Enemy Spaceships • 💥 Laser Ray Attacks</p>
+                <p>🌌 Deep Space Background • 🏆 High Scores</p>
+            </div>
+            <button id="start-btn" class="btn-primary">START GAME</button>
+            <button id="highscores-btn" class="btn-secondary">HIGH SCORES</button>
+            <div class="credits">
+                <p>Pixel Art: Legacy Collection</p>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="hidden">
+            <h1>GAME OVER</h1>
+            <div id="final-score">SCORE: 0</div>
+            <div id="final-wave">REACHED WAVE: 1</div>
+            <div id="max-combo">MAX COMBO: x1</div>
+            <div id="high-score-rank" class="hidden">NEW HIGH SCORE!</div>
+            <button id="restart-btn" class="btn-primary">PLAY AGAIN</button>
+            <button id="menu-btn" class="btn-secondary">MAIN MENU</button>
+        </div>
+
+        <!-- Pause Screen -->
+        <div id="pause-screen" class="hidden">
+            <h1>PAUSED</h1>
+            <p>Press ESC to resume</p>
+            <button id="resume-btn" class="btn-primary">RESUME</button>
+            <button id="quit-btn" class="btn-secondary">QUIT TO MENU</button>
+        </div>
+
+        <!-- Wave Complete Notification -->
+        <div id="wave-complete" class="hidden">
+            <h2>WAVE COMPLETE!</h2>
+            <p id="wave-bonus">+1000 BONUS</p>
+        </div>
+
+        <!-- Boss Warning -->
+        <div id="boss-warning" class="hidden">
+            <h1 class="warning-text">⚠ WARNING ⚠</h1>
+            <h2>BOSS APPROACHING!</h2>
+            <p>Prepare for battle!</p>
+        </div>
+
+        <!-- High Scores Screen -->
+        <div id="highscores-screen" class="hidden">
+            <h1>HIGH SCORES</h1>
+            <div id="highscores-list"></div>
+            <button id="back-btn" class="btn-primary">BACK</button>
+            <button id="clear-scores-btn" class="btn-secondary">CLEAR SCORES</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/particle.js"></script>
+    <script src="js/projectile.js"></script>
+    <script src="js/weapon.js"></script>
+    <script src="js/powerup.js"></script>
+    <script src="js/enemy.js"></script>
+    <script src="js/boss.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
